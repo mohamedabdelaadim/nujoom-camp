@@ -1,0 +1,16 @@
+{
+  "name": "portfolio-safari",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": { "dev": "vite", "build": "vite build", "preview": "vite preview" },
+  "dependencies": {
+    "gsap": "^3.13.0",
+    "lenis": "^1.3.0",
+    "@fontsource/fraunces": "^5",
+    "@fontsource/urbanist": "^5",
+    "@fontsource/rakkas": "^5",
+    "@fontsource/mada": "^5"
+  },
+  "devDependencies": { "vite": "^7" }
+}
